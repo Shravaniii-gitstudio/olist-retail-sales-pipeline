@@ -76,7 +76,7 @@ Page 2: Delivery and Reviews
 ## Repository structure
 
 ```
-olist-retail-pipeline/
+olist-retail-sale-pipeline/
   notebooks/        01_bronze_ingestion, 02_silver_cleaning, 03_gold_modeling (.ipynb)
   powerbi/          retail_sales_dashboard.pbix
   images/           architecture diagram and dashboard screenshots
