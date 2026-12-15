@@ -80,7 +80,7 @@ olist-retail-sale-pipeline/
   notebooks/        01_bronze_ingestion, 02_silver_cleaning, 03_gold_modeling (.ipynb)
   powerbi/          retail_sales_dashboard.pbix
   images/           architecture diagram and dashboard screenshots
-  screenshots/      pipeline, data model and verification screenshots
+  Screenshots/      pipeline, data model and verification screenshots
   README.md
 ```
 
